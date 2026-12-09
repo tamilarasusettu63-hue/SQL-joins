@@ -16,7 +16,7 @@ See the `screenshots/` folder: one image per query (`01_where.png` to `06_cte.pn
     sqlite3 -header -column shop.db < queries.sql
 
 ## What I learned
-(Write in your own words. Ideas to reflect on: what was the difference
+Ideas to reflect on: what was the difference
 between JOIN and LEFT JOIN when I looked for customers with no orders?
 Why does WHERE not work on SUM() and what would I use instead? When did a
 CTE make a query easier to read?)
